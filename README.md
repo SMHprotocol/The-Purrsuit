@@ -14,10 +14,10 @@ A Python mini-game where you collect items, earn points, and dodge enemies — b
 
 ---
 
-### **Skills Used:** 
+### **Skills Used** 
 Python, keyboard input handling  
 
-### **Future Plans:** 
+### **Future Plans** 
 Expand the map, add obstacles, power-ups, and many more mechanics
 
 ---
